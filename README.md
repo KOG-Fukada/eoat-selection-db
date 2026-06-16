@@ -74,8 +74,10 @@ output/source_profile_report.md
 ## Python依存ライブラリ
 
 - Python 3.10以上を推奨
-- `openpyxl`
+- `openpyxl`（任意。インストールできる環境では推奨）
 - `PyYAML` は現時点では必須ではありませんが、今後スキーマYAMLを読む処理で利用する可能性があります。
+
+ネットワーク制限などで `openpyxl` をインストールできない場合でも、スクリプトは標準ライブラリだけで `.xlsx` / `.xlsm` の基本構造調査を試行します。その場合は、`pip install` に失敗しても次のコマンドへ進んでください。
 
 ## 元ファイルを変更しない運用ルール
 
@@ -104,7 +106,7 @@ output/source_profile_report.md
 - `output/*.xlsx`
 - `output/*.xlsm`
 
-Excel元ファイルは、ローカル環境または承認済みの社内ストレージに配置してください。構造調査を行う場合は、ローカルの `source/` 配下にExcelファイルを置いたうえで、以下を実行します。
+Excel元ファイルは、ローカル環境または承認済みの社内ストレージに配置してください。構造調査を行う場合は、ローカルの `source/` 配下にExcelファイルを置いたうえで、以下を実行します。`openpyxl` をインストールできない社内ネットワーク環境でも、標準ライブラリによる簡易読取で基本的なシート名・列名・空欄率などの調査を試行します。
 
 ```bash
 python scripts/profile_source_workbooks.py

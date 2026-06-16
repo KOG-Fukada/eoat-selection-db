@@ -6,6 +6,9 @@ from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Any
+import re
+import zipfile
+from xml.etree import ElementTree
 
 try:
     from openpyxl import Workbook, load_workbook
@@ -53,6 +56,162 @@ class SheetProfile:
     error: str = ""
 
 
+@dataclass
+class FallbackSheet:
+    """openpyxl未導入環境で使う最小限のシート表現。"""
+
+    title: str
+    rows: list[tuple[Any, ...]]
+    max_row: int
+    max_column: int
+
+    def iter_rows(self, values_only: bool = True) -> list[tuple[Any, ...]]:
+        """openpyxlのiter_rows(values_only=True)相当の値を返す。"""
+        if not values_only:
+            raise ValueError("FallbackSheetはvalues_only=Trueのみ対応しています。")
+        return self.rows
+
+
+@dataclass
+class FallbackWorkbook:
+    """openpyxl未導入環境で使う最小限のワークブック表現。"""
+
+    worksheets: list[FallbackSheet]
+
+    def close(self) -> None:
+        """openpyxl互換のためのダミーclose。"""
+        return None
+
+
+def namespace_tag(namespace: str, tag: str) -> str:
+    """ElementTree用の名前空間付きタグ名を返す。"""
+    return f"{{{namespace}}}{tag}"
+
+
+def column_index_from_cell_ref(cell_ref: str) -> int:
+    """Excelセル参照（例: AB12）から1始まりの列番号を返す。"""
+    match = re.match(r"([A-Z]+)", cell_ref.upper())
+    if not match:
+        return 1
+    index = 0
+    for char in match.group(1):
+        index = index * 26 + (ord(char) - ord("A") + 1)
+    return index
+
+
+def row_index_from_cell_ref(cell_ref: str) -> int:
+    """Excelセル参照（例: AB12）から1始まりの行番号を返す。"""
+    match = re.search(r"(\d+)$", cell_ref)
+    return int(match.group(1)) if match else 1
+
+
+def read_xml_from_archive(archive: zipfile.ZipFile, name: str) -> ElementTree.Element:
+    """XLSXアーカイブ内のXMLを読み込む。"""
+    with archive.open(name) as handle:
+        return ElementTree.parse(handle).getroot()
+
+
+def read_shared_strings(archive: zipfile.ZipFile) -> list[str]:
+    """sharedStrings.xmlから共有文字列を読み取る。"""
+    if "xl/sharedStrings.xml" not in archive.namelist():
+        return []
+    root = read_xml_from_archive(archive, "xl/sharedStrings.xml")
+    ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    strings: list[str] = []
+    for si in root.findall(namespace_tag(ns, "si")):
+        text_parts = [node.text or "" for node in si.iter(namespace_tag(ns, "t"))]
+        strings.append("".join(text_parts))
+    return strings
+
+
+def workbook_relationships(archive: zipfile.ZipFile) -> dict[str, str]:
+    """workbook.xml.relsからrIdとシートXMLパスの対応を読み取る。"""
+    root = read_xml_from_archive(archive, "xl/_rels/workbook.xml.rels")
+    rel_ns = "http://schemas.openxmlformats.org/package/2006/relationships"
+    relationships: dict[str, str] = {}
+    for rel in root.findall(namespace_tag(rel_ns, "Relationship")):
+        rel_id = rel.attrib.get("Id", "")
+        target = rel.attrib.get("Target", "")
+        if not rel_id or not target:
+            continue
+        if target.startswith("/"):
+            path = target.lstrip("/")
+        else:
+            path = f"xl/{target}" if not target.startswith("xl/") else target
+        relationships[rel_id] = path
+    return relationships
+
+
+def workbook_sheets(archive: zipfile.ZipFile) -> list[tuple[str, str]]:
+    """workbook.xmlからシート名とrIdの一覧を読み取る。"""
+    root = read_xml_from_archive(archive, "xl/workbook.xml")
+    ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    rel_ns = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    sheets: list[tuple[str, str]] = []
+    sheets_node = root.find(namespace_tag(ns, "sheets"))
+    if sheets_node is None:
+        return sheets
+    for sheet in sheets_node.findall(namespace_tag(ns, "sheet")):
+        name = sheet.attrib.get("name", "(名称なしシート)")
+        rel_id = sheet.attrib.get(namespace_tag(rel_ns, "id"), "")
+        sheets.append((name, rel_id))
+    return sheets
+
+
+def cell_text(cell: ElementTree.Element, shared_strings: list[str]) -> Any:
+    """セルXMLから値を取り出す。数値は文字列として扱い、構造調査時の表示を優先する。"""
+    ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    cell_type = cell.attrib.get("t", "")
+    if cell_type == "inlineStr":
+        return "".join(node.text or "" for node in cell.iter(namespace_tag(ns, "t")))
+
+    value_node = cell.find(namespace_tag(ns, "v"))
+    if value_node is None or value_node.text is None:
+        return None
+    raw_value = value_node.text
+    if cell_type == "s":
+        try:
+            return shared_strings[int(raw_value)]
+        except (ValueError, IndexError):
+            return raw_value
+    if cell_type == "b":
+        return "TRUE" if raw_value == "1" else "FALSE"
+    return raw_value
+
+
+def load_workbook_without_openpyxl(file_path: Path) -> FallbackWorkbook:
+    """標準ライブラリだけでxlsx/xlsmのシート値を読み取る簡易ローダー。"""
+    worksheets: list[FallbackSheet] = []
+    with zipfile.ZipFile(file_path) as archive:
+        shared_strings = read_shared_strings(archive)
+        relationships = workbook_relationships(archive)
+        for sheet_name, rel_id in workbook_sheets(archive):
+            sheet_path = relationships.get(rel_id)
+            if not sheet_path or sheet_path not in archive.namelist():
+                continue
+            root = read_xml_from_archive(archive, sheet_path)
+            ns = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+            sparse_rows: dict[int, dict[int, Any]] = {}
+            max_row = 0
+            max_column = 0
+            for row in root.iter(namespace_tag(ns, "row")):
+                row_number = int(row.attrib.get("r", max_row + 1))
+                max_row = max(max_row, row_number)
+                row_values = sparse_rows.setdefault(row_number, {})
+                for cell in row.findall(namespace_tag(ns, "c")):
+                    cell_ref = cell.attrib.get("r", f"A{row_number}")
+                    col_number = column_index_from_cell_ref(cell_ref)
+                    max_column = max(max_column, col_number)
+                    max_row = max(max_row, row_index_from_cell_ref(cell_ref))
+                    row_values[col_number] = cell_text(cell, shared_strings)
+            dense_rows: list[tuple[Any, ...]] = []
+            for row_number in range(1, max_row + 1):
+                values = sparse_rows.get(row_number, {})
+                dense_rows.append(tuple(values.get(col_number) for col_number in range(1, max_column + 1)))
+            worksheets.append(FallbackSheet(sheet_name, dense_rows, max_row, max_column))
+    return FallbackWorkbook(worksheets)
+
+
 def is_target_workbook(path: Path) -> bool:
     """調査対象のExcelファイルか判定する。"""
     if path.name.startswith("~$"):
@@ -85,7 +244,7 @@ def find_header_row(rows: list[tuple[Any, ...]]) -> int | None:
     best_score = 0
     for row_number, row in enumerate(rows[:20], start=1):
         non_blank = sum(not is_blank(value) for value in row)
-        text_like = sum(isinstance(value, str) and value.strip() for value in row)
+        text_like = sum(isinstance(value, str) and bool(value.strip()) for value in row)
         score = non_blank + text_like
         if non_blank > 0 and score > best_score:
             best_row = row_number
@@ -174,28 +333,12 @@ def profile_sheet(file_path: Path, sheet: Any) -> SheetProfile:
 def profile_workbooks(workbooks: list[Path]) -> list[SheetProfile]:
     """複数ブックを読み取り、シート単位の調査結果を返す。"""
     profiles: list[SheetProfile] = []
-    if load_workbook is None:
-        for file_path in workbooks:
-            profiles.append(
-                SheetProfile(
-                    file_path=file_path,
-                    file_name=file_path.name,
-                    sheet_name="(読取不可)",
-                    max_row=0,
-                    max_column=0,
-                    data_row_count=0,
-                    header_row=None,
-                    column_names=[],
-                    blank_row_count=0,
-                    blank_column_count=0,
-                    columns=[],
-                    error="openpyxlがインストールされていないため読取できません。",
-                )
-            )
-        return profiles
     for file_path in workbooks:
         try:
-            workbook = load_workbook(file_path, read_only=True, data_only=True, keep_vba=file_path.suffix.lower() == ".xlsm")
+            if load_workbook is not None:
+                workbook = load_workbook(file_path, read_only=True, data_only=True, keep_vba=file_path.suffix.lower() == ".xlsm")
+            else:
+                workbook = load_workbook_without_openpyxl(file_path)
             for sheet in workbook.worksheets:
                 profiles.append(profile_sheet(file_path, sheet))
             workbook.close()
@@ -257,8 +400,6 @@ def sheet_xml(rows: list[list[Any]]) -> str:
 
 def write_minimal_xlsx_report(workbooks: list[Path], profiles: list[SheetProfile]) -> None:
     """openpyxl未導入環境向けに、標準ライブラリだけで最小限のXLSXを出力する。"""
-    import zipfile
-
     sheets = [
         ("調査概要", [
             ["項目", "値"],
