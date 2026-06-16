@@ -1,0 +1,2 @@
+# 任意の推奨依存ライブラリ。インストールできない環境でも scripts/profile_source_workbooks.py は簡易読取で動作します。
+openpyxl>=3.1
