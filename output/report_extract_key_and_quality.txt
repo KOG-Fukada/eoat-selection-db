@@ -1,0 +1,603 @@
+> C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:868:## 空欄率が高い列
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:869:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_14`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:870:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_15`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:871:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_16`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:872:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_17`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:873:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_18`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:874:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_19`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:875:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_20`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:876:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_21`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:877:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_22`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:878:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_23`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:879:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_24`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:880:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_25`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:881:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_26`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:882:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_27`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:883:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_28`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:884:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_29`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:885:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_30`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:886:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_31`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:887:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_32`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:888:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_33`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:889:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_34`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:890:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_35`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:891:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_36`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:892:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_37`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:893:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_38`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:894:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_39`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:895:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_40`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:896:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_41`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:897:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_42`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:898:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_43`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:899:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_44`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:900:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_45`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:901:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_46`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:902:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_47`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:903:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_48`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:904:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_49`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:905:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_50`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:906:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_51`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:907:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_52`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:908:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_53`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:909:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_54`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:910:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_55`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:911:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_56`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:912:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_57`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:913:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_58`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:914:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_59`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:915:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_60`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:916:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_61`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:917:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_62`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:918:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_63`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:919:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_64`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:920:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_65`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:921:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_66`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:922:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_67`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:923:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_68`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:924:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_69`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:925:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_70`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:926:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_71`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:927:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_72`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:928:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_73`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:929:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_74`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:930:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_75`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:931:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_76`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:932:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_77`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:933:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_78`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:934:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_79`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:935:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `未命名列_80`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:936:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `合成最高速度_mm_s`: 空欄率 99.2%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:937:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `標準サイクルタイム_sec`: 空欄率 89.1%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:938:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `連続サイクルタイム_sec`: 空欄率 94.5%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:939:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `別管理理由`: 空欄率 96.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:940:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A対象外理由`: 空欄率 99.2%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:941:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `未命名列_9`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:942:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `未命名列_10`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:943:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `未命名列_11`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:944:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06FZ_レビュー用サマリ_v61` / `未命名列_3`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:945:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06FZ_レビュー用サマリ_v61` / `未命名列_6`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:946:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06FZ_レビュー用サマリ_v61` / `可搬重量ランク`: 空欄率 70.4%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:947:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06FZ_レビュー用サマリ_v61` / `件数`: 空欄率 70.4%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:948:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_11`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:949:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_12`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:950:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_13`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:951:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_14`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:952:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_15`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:953:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_16`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:954:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_17`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:955:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_18`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:956:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_19`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:957:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_20`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:958:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_21`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:959:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_22`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:960:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_23`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:961:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_24`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:962:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_25`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:963:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_26`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:964:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_27`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:965:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_28`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:966:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_29`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:967:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_30`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:968:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_31`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:969:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_32`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:970:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_33`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:971:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_34`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:972:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_35`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:973:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_36`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:974:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_37`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:975:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_38`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:976:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_39`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:977:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_40`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:978:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_41`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:979:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_42`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:980:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_43`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:981:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_44`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:982:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_45`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:983:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_46`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:984:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_47`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:985:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_48`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:986:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_49`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:987:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_50`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:988:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_51`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:989:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_52`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:990:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_53`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:991:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_54`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:992:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_55`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:993:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_56`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:994:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_57`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:995:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_58`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:996:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_59`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:997:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_60`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:998:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_61`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:999:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_62`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1000:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_63`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1001:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_64`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1002:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_65`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1003:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_66`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1004:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_67`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1005:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_68`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1006:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_69`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1007:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_70`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1008:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_71`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1009:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_72`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1010:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_73`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1011:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_74`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1012:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_75`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1013:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_76`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1014:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_77`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1015:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_78`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1016:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_79`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1017:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `未命名列_80`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1018:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `未命名列_5`: 空欄率 55.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1019:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `未命名列_6`: 空欄率 55.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1020:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `8:3001mm以上`: 空欄率 76.5%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1021:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `要確認`: 空欄率 76.5%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1022:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `要確認`: 空欄率 75.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1023:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `合成最高速度_mm_s`: 空欄率 99.1%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1024:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `標準サイクルタイム_sec`: 空欄率 88.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1025:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `v66_追加整備版`: 空欄率 84.2%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1026:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `除外/別枠理由`: 空欄率 96.2%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1027:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `レビュー判定`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1028:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `決定内容`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1029:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `追加確認要否`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1030:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1031:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1032:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `コメント`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1033:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1034:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1035:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09R_レビュー用総括サマリ_未提携` / `優先`: 空欄率 55.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1036:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09R_レビュー用総括サマリ_未提携` / `備考`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1037:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Q_速度タクト調査対象_v67` / `現状速度`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1038:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Q_速度タクト調査対象_v67` / `現状標準サイクル`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1039:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YC_外部資料依頼明細_v68` / `回答期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1040:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YN_外部資料依頼_v70` / `回答期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1041:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YN_外部資料依頼_v70` / `会議担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1042:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YQ_レビュー決定ログ_v70` / `会議判断`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1043:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YQ_レビュー決定ログ_v70` / `担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1044:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YQ_レビュー決定ログ_v70` / `期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1045:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YQ_レビュー決定ログ_v70` / `完了チェック`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1046:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YQ_レビュー決定ログ_v70` / `メモ`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1047:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YR_配布前チェック_v70` / `担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1048:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YR_配布前チェック_v70` / `期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1049:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YR_配布前チェック_v70` / `メモ`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1050:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09X_最終レビュー一枚サマリ_v71` / `外部資料依頼優先度`: 空欄率 63.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1051:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09X_最終レビュー一枚サマリ_v71` / `件数`: 空欄率 63.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1052:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09X_最終レビュー一枚サマリ_v71` / `08A/08C投入パッケージ`: 空欄率 63.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1053:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09X_最終レビュー一枚サマリ_v71` / `件数`: 空欄率 63.6%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1054:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZD_公式確認反映候補_v73` / `標準サイクルsec`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1055:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZF_資料依頼実行表_v74` / `担当`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1056:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZF_資料依頼実行表_v74` / `依頼日`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1057:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZF_資料依頼実行表_v74` / `期限`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1058:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZV_速度タクト追加候補_v76` / `既存_合成最高速度_mm_s`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1059:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZV_速度タクト追加候補_v76` / `既存_標準サイクル_sec`: 空欄率 89.7%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1060:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZAL_速度最終消込` / `合成最高速度_mm_s`: 空欄率 99.2%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1061:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZAL_速度最終消込` / `標準サイクル_sec`: 空欄率 89.1%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1062:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06ZAL_速度最終消込` / `連続サイクル_sec`: 空欄率 94.5%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1063:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00_レビュー整理サマリ` / `レビュー上の意味`: 空欄率 57.9%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1064:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00_レビュー整理サマリ` / `未命名列_4`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1065:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00_レビュー整理サマリ` / `未命名列_7`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1066:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00A_整理削除ログ` / `未命名列_5`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1067:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00A_整理削除ログ` / `未命名列_6`: 空欄率 100.0%
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1068:- `source/mechanical_chuck_eoat_db/mechanical_chuck_eoat_db.xlsx` / `00A_整理削除ログ` / `未命名列_7`: 空欄率 100.0%
+> C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1917:## キー候補列
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1918:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00_正式版ナビ_v63` / `参照順`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1919:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00_正式版ナビ_v63` / `シート`: 空欄率 6.2%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1920:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00_正式版ナビ_v63` / `用途`: 空欄率 6.2%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1921:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `メーカー名`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1922:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `主要ロボット分類`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1923:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `対象業界`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1924:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `得意工程`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1925:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `主な製品群`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1926:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `調査対象にする理由`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1927:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `提携先DBとの比較上の意味`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1928:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `備考`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1929:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `公式資料URL`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1930:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `ロボット分類`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1931:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `主な工程`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1932:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `対象ワーク`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1933:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `向く業界`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1934:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `未提携先の主な候補`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1935:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `EOAT接続上の論点`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1936:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `比較時の見方`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1937:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `04_ロボット分類_一次選定表` / `備考`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1938:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A_ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1939:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `元ロボット形式ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1940:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `製品形式`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1941:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `メーカー/企業`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1942:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `06A行数`: 空欄率 0.0%, ユニーク値数 13
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1943:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `レビュー優先コメント`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1944:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `メーカー/企業`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1945:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `統合対象`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1946:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `統合目的`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1947:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `主キー候補`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1948:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `補助キー候補`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1949:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `正規化ルール`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1950:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `使用シート`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1951:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `未処理リスク`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1952:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Y_統合キー設計` / `対応方針`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1953:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `統合項目`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1954:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `未提携先06A列`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1955:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `提携先06A想定列`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1956:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `統合キー/比較での役割`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1957:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `正規化ルール`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1958:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `変換チェック`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1959:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `想定リスク`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1960:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `備考`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1961:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `検索ビュー名`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1962:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `主な利用者`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1963:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `主要フィルタ`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1964:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `表示すべき項目`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1965:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `利用シーン`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1966:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `関連DB/シート`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1967:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `未確認条件・注意点`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1968:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `営業ビューID`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1969:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `対象業界/工程`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1970:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `顧客課題`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1971:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `検索条件_ロボット`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1972:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `検索条件_EOAT`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1973:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `未提携ベンチマーク`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1974:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `提携先DBで見る軸`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1975:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `初回質問`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1976:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `注意/除外条件`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1977:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `メーカー`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1978:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `シリーズ/カテゴリ`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1979:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `対象`: 空欄率 0.0%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1980:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `06A更新`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1981:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `08A/08C扱い`: 空欄率 0.0%, ユニーク値数 14
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1982:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `残る確認事項`: 空欄率 0.0%, ユニーク値数 14
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1983:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `次アクション`: 空欄率 0.0%, ユニーク値数 14
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1984:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `情報源URL`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1985:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GB_08A08C接続ゲート_v62` / `ゲート`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1986:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GB_08A08C接続ゲート_v62` / `判定条件`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1987:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GB_08A08C接続ゲート_v62` / `08A/08C扱い`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1988:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GB_08A08C接続ゲート_v62` / `対象例`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1989:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GB_08A08C接続ゲート_v62` / `備考`: 空欄率 0.0%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1990:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `メーカー`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1991:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `シリーズ/対象`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1992:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `依頼資料`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1993:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `必須確認項目`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1994:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `目的`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1995:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `依頼先候補`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1996:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `URL/根拠`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1997:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `現在の06A行`: 空欄率 0.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1998:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `現状課題`: 空欄率 0.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:1999:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `個別形式化後に必要な列`: 空欄率 0.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2000:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `08A/08C扱い`: 空欄率 0.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2001:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `次アクション`: 空欄率 0.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2002:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GE_完成判定_v62` / `判定項目`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2003:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GE_完成判定_v62` / `v61状態`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2004:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GE_完成判定_v62` / `v62対応`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2005:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GE_完成判定_v62` / `運用ルール`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2006:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `08F_ID`: 空欄率 0.0%, ユニーク値数 86
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2007:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `資料名/ページ名`: 空欄率 0.0%, ユニーク値数 81
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2008:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `確認できた項目`: 空欄率 0.0%, ユニーク値数 77
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2009:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `取得できなかった項目`: 空欄率 0.0%, ユニーク値数 75
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2010:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `No`: 空欄率 0.0%, ユニーク値数 168
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2011:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `削除シート名`: 空欄率 0.0%, ユニーク値数 168
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2012:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `確認日`: 空欄率 0.0%, ユニーク値数 39
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2013:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00D_提携先DB差異確認_v64` / `観点`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2014:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `3:601?900mm`: 空欄率 2.9%, ユニーク値数 28
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2015:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `5:1301?2000mm`: 空欄率 2.9%, ユニーク値数 30
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2016:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `3:5kg超?10kg`: 空欄率 2.8%, ユニーク値数 30
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2017:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `5:25kg?49kg`: 空欄率 2.8%, ユニーク値数 31
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2018:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06D_省スペース設置自由度` / `229`: 空欄率 5.3%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2019:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06D_省スペース設置自由度` / `設置自由度評価済`: 空欄率 5.3%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2020:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `特殊環境カテゴリ`: 空欄率 0.0%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2021:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `要確認`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2022:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `対象形式数`: 空欄率 0.0%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2023:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `主なメーカー`: 空欄率 0.0%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2024:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `主な機構`: 空欄率 0.0%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2025:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `代表形式例`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2026:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `06A_ID`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2027:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `製品形式`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2028:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `未提携先`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2029:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `主な機構/マップ`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2030:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `性能レンジ`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2031:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `特殊環境・協働の切り口`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2032:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `技術リスク/注意点`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2033:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `代表情報源URL`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2034:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `未提携先`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2035:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `可搬レンジ`: 空欄率 0.0%, ユニーク値数 13
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2036:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `リーチレンジ`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2037:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `主な機構`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2038:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `代表情報源URL`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2039:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `未提携先`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2040:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `代表情報源URL`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2041:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `優先`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2042:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `レビュー対象領域`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2043:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `主な対象企業`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2044:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `対象件数/規模感`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2045:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `見る性能軸`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2046:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `優先理由`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2047:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `レビュー観点`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2048:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `想定される結論`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2049:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `関連シート`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2050:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06V_レビュー対象優先順位` / `次アクション`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2051:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `メーカー`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2052:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `特殊環境ステータス`: 空欄率 0.0%, ユニーク値数 14
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2053:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `EOAT接続ゲート概況`: 空欄率 0.0%, ユニーク値数 14
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2054:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `代表情報源URL`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2055:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `作成日`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2056:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `2026-06-12`: 空欄率 0.0%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2057:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `入力ファイル`: 空欄率 5.3%, ユニーク値数 18
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2058:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `未提携先ロボットDB_比較シート整備版_v65.xlsx`: 空欄率 5.3%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2059:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00F_追加整備サマリ_v66` / `出力`: 空欄率 5.3%, ユニーク値数 18
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2060:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `06A_ID`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2061:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `製品形式`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2062:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `06A_ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2063:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `製品形式`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2064:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `06A_ID`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2065:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `論点ID`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2066:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `レビュー論点`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2067:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `現状認識`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2068:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `レビューで決めること`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2069:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `推奨結論`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2070:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `追加確認資料`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2071:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06U_メンバーレビュー論点_未提携` / `関連シート`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2072:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `入力No`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2073:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `論点ID`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2074:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `レビュー対象`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2075:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `関連シート`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2076:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06WA_レビュー判定入力` / `推奨初期判定`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2077:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `No`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2078:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `領域`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2079:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `対象メーカー`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2080:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `対象範囲`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2081:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `アクション`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2082:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `完了条件`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2083:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06XA_会議後アクション管理` / `関連シート`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2084:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09R_レビュー用総括サマリ_未提携` / `分類`: 空欄率 0.0%, ユニーク値数 18
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2085:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09R_レビュー用総括サマリ_未提携` / `件数/状態`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2086:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00S_シート構成索引_v66` / `No`: 空欄率 0.0%, ユニーク値数 39
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2087:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00S_シート構成索引_v66` / `シート名`: 空欄率 0.0%, ユニーク値数 39
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2088:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06L_特殊環境タグ正規化_v67` / `06A_ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2089:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06L_特殊環境タグ正規化_v67` / `製品形式`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2090:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06M_EOAT接続ゲート_v67` / `06A_ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2091:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06M_EOAT接続ゲート_v67` / `製品形式`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2092:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06N_提携先比較ギャップ_v67` / `メーカー/企業`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2093:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06P_重点メーカー深掘り計画_v67` / `メーカー/企業`: 空欄率 0.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2094:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06P_重点メーカー深掘り計画_v67` / `対象件数`: 空欄率 0.0%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2095:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Q_速度タクト調査対象_v67` / `06A_ID`: 空欄率 0.0%, ユニーク値数 179
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2096:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Q_速度タクト調査対象_v67` / `製品形式`: 空欄率 0.0%, ユニーク値数 179
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2097:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09S_比較資料出力ビュー_v67` / `06A_ID`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2098:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09S_比較資料出力ビュー_v67` / `製品形式`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2099:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00G_追加整備サマリ_v67` / `項目`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2100:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00G_追加整備サマリ_v67` / `内容`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2101:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00G_追加整備サマリ_v67` / `備考`: 空欄率 0.0%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2102:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00T_v67追加シート索引` / `シート名`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2103:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00T_v67追加シート索引` / `目的`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2104:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00T_v67追加シート索引` / `主な利用者`: 空欄率 0.0%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2105:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00T_v67追加シート索引` / `次工程での使い方`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2106:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00H_追加整備サマリ_v68` / `v68追加整備サマリ`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2107:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00H_追加整備サマリ_v68` / `内容`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2108:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00H_追加整備サマリ_v68` / `判断への使い方`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2109:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00H_追加整備サマリ_v68` / `備考`: 空欄率 0.0%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2110:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09T_会議用ダッシュボード_v68` / `メーカー/企業`: 空欄率 0.0%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2111:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09T_会議用ダッシュボード_v68` / `最大リーチmm`: 空欄率 5.9%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2112:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09T_会議用ダッシュボード_v68` / `平均レビュー点`: 空欄率 0.0%, ユニーク値数 15
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2113:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `09T_会議用ダッシュボード_v68` / `主要機構Top3`: 空欄率 0.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2114:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YB_比較投入判定_v68` / `06A_ID`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2115:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YB_比較投入判定_v68` / `製品形式`: 空欄率 0.0%, ユニーク値数 238
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2116:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YC_外部資料依頼明細_v68` / `06A_ID`: 空欄率 0.0%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:2117:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06YC_外部資料依頼明細_v68` / `製品形式`: 空欄率 0.0%, ユニーク値数 229
+> C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3647:## 重複注意列
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3648:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `提携区分`: 重複率 94.1%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3649:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `01_未提携先メーカー一覧` / `優先度`: 重複率 70.6%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3650:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `提携区分`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3651:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `メーカー/企業`: 重複率 92.9%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3652:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `取扱元/正規化メモ`: 重複率 96.2%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3653:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `シリーズ/カテゴリ`: 重複率 75.6%, ユニーク値数 58
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3654:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `形式粒度`: 重複率 97.9%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3655:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `ロボット機構分類_元`: 重複率 95.8%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3656:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `ロボット機構分類_正規化`: 重複率 96.2%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3657:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `ロボット機構分類_補正後`: 重複率 96.2%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3658:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `マップ分類_補正後`: 重複率 97.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3659:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `主要マップ_補正後`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3660:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `副次マップ_補正後`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3661:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `協働区分`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3662:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `協働・安全適性ランク`: 重複率 97.9%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3663:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `用途カテゴリ`: 重複率 79.0%, ユニーク値数 50
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3664:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A判定可否`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3665:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A登録区分`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3666:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A登録区分_補正後`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3667:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06B以降使用可否`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3668:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06B以降使用可否_補正後`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3669:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `最大可搬質量_kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3670:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `最大可搬_下限kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3671:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `最大可搬_上限kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3672:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `最大可搬_既存採用kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3673:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `最大可搬_推奨採用kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3674:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `確定可搬kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3675:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `可搬重量ランク`: 重複率 96.6%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3676:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `可搬重量ランク_範囲補正`: 重複率 96.6%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3677:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `リーチランク`: 重複率 95.0%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3678:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `リーチランク_範囲補正`: 重複率 95.0%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3679:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `繰返し位置決め精度_mm`: 重複率 86.6%, ユニーク値数 32
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3680:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `確定精度mm`: 重複率 88.2%, ユニーク値数 20
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3681:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `精度ランク`: 重複率 96.6%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3682:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `精度ランク_06C`: 重複率 96.6%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3683:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `速度/タクト適性ランク`: 重複率 97.9%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3684:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `省スペース性ランク`: 重複率 97.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3685:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `設置自由度ランク`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3686:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `取付方法`: 重複率 91.6%, ユニーク値数 20
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3687:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `設置自由度区分`: 重複率 92.4%, ユニーク値数 18
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3688:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `特殊環境タグ`: 重複率 89.1%, ユニーク値数 26
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3689:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `特殊環境タグ_確定`: 重複率 89.1%, ユニーク値数 26
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3690:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `特殊環境対応ランク`: 重複率 97.1%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3691:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `特殊環境_適用範囲`: 重複率 87.6%, ユニーク値数 26
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3692:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `耐環境・特殊環境メモ`: 重複率 86.6%, ユニーク値数 32
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3693:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT搭載適性ランク`: 重複率 96.2%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3694:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_ユーザー配線`: 重複率 72.3%, ユニーク値数 66
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3695:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_ユーザー配管`: 重複率 73.1%, ユニーク値数 64
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3696:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_許容トルク_Nm`: 重複率 71.8%, ユニーク値数 67
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3697:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_許容負荷モーメント_Nm`: 重複率 71.4%, ユニーク値数 68
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3698:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_許容慣性_kgm2`: 重複率 71.8%, ユニーク値数 67
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3699:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_ツール重心制限`: 重複率 72.3%, ユニーク値数 66
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3700:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_フランジ/取付条件`: 重複率 73.1%, ユニーク値数 64
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3701:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `EOAT取付_実装リスク`: 重複率 71.0%, ユニーク値数 69
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3702:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `08A統合向けタグ`: 重複率 76.9%, ユニーク値数 55
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3703:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `07候補関連`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3704:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `07候補関連_補正後`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3705:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `10拡張候補関連`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3706:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `10拡張候補関連_補正後`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3707:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `08F関連`: 重複率 83.6%, ユニーク値数 39
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3708:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `08F関連_補正後`: 重複率 84.0%, ユニーク値数 38
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3709:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `条件付き可の条件`: 重複率 85.3%, ユニーク値数 34
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3710:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `別管理理由`: 重複率 50.0%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3711:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `06A対象外理由`: 重複率 50.0%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3712:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `補正理由`: 重複率 90.3%, ユニーク値数 23
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3713:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `補正注意点`: 重複率 87.4%, ユニーク値数 30
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3714:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `技術選定リスク`: 重複率 71.8%, ユニーク値数 67
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3715:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `情報源URL`: 重複率 62.2%, ユニーク値数 90
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3716:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06A_未提携ロボット形式_性能比較表` / `備考`: 重複率 60.1%, ユニーク値数 95
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3717:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `条件付き可`: 重複率 75.0%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3718:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `要確認`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3719:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `別管理`: 重複率 81.2%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3720:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06W_データ品質チェック` / `対象外`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3721:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `条件付き可`: 重複率 76.5%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3722:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `要確認`: 重複率 88.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3723:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `許容負荷未確認`: 重複率 58.8%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3724:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `EOAT優先度`: 重複率 82.4%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3725:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06X_EOAT接続確認` / `次回確認観点`: 重複率 76.5%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3726:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `必須度`: 重複率 84.2%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3727:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AJ_統合前_列マッピング` / `優先度`: 重複率 84.2%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3728:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06AY_統合後_検索ビュー設計` / `作成優先度`: 重複率 80.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3729:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06BZ_統合後_営業ビュー` / `資料化優先度`: 重複率 71.4%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3730:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GA_残課題解決台帳_v62` / `解決区分`: 重複率 66.7%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3731:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `依頼優先度`: 重複率 80.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3732:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GC_外部資料依頼票_v62` / `ステータス`: 重複率 80.0%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3733:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06GD_Delta個別形式化_v62` / `情報源URL`: 重複率 50.0%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3734:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `メーカー`: 重複率 75.8%, ユニーク値数 22
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3735:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `資料種別`: 重複率 78.0%, ユニーク値数 20
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3736:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `08F_根拠資料_確認履歴DB` / `登録日`: 重複率 89.0%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3737:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `元の表示状態`: 重複率 98.8%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3738:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `行数`: 重複率 73.8%, ユニーク値数 44
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3739:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `列数`: 重複率 88.1%, ユニーク値数 20
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3740:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00Z_削除シート台帳_v63` / `削除理由`: 重複率 97.6%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3741:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `対象ファイル`: 重複率 52.5%, ユニーク値数 19
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3742:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `未命名列_5`: 重複率 83.3%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3743:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00C_最終確認_v64` / `未命名列_6`: 重複率 77.8%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3744:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `00D_提携先DB差異確認_v64` / `対応要否`: 重複率 64.7%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3745:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `可搬重量＼リーチ`: 重複率 70.6%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3746:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `1:350mm以下`: 重複率 63.6%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3747:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `6:2001?2500mm`: 重複率 78.8%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3748:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `8:3001mm以上`: 重複率 50.0%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3749:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06B_可搬リーチマップ` / `要確認`: 重複率 87.5%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3750:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `精度ランク＼可搬重量ランク`: 重複率 69.4%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3751:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `1:1kg以下`: 重複率 71.4%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3752:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `2:1kg超?5kg`: 重複率 51.4%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3753:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `6:50kg?99kg`: 重複率 82.9%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3754:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06C_精度可搬マップ` / `要確認`: 重複率 88.9%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3755:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06D_省スペース設置自由度` / `対象行数`: 重複率 57.9%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3756:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06D_省スペース設置自由度` / `229`: 重複率 55.6%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3757:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06D_省スペース設置自由度` / `注意`: 重複率 83.3%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3758:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `標準仕様`: 重複率 63.6%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3759:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `オプション仕様`: 重複率 72.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3760:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `非対応/標準環境`: 重複率 81.8%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3761:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `公式確認レベル`: 重複率 81.8%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3762:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06E_特殊環境対応` / `次アクション`: 重複率 81.8%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3763:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `比較区分`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3764:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `メーカー/企業`: 重複率 93.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3765:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `シリーズ/カテゴリ`: 重複率 76.0%, ユニーク値数 55
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3766:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `06A判定可否`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3767:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `06A登録区分_補正後`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3768:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `06B以降使用可否_補正後`: 重複率 99.6%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3769:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `ロボット機構分類_元`: 重複率 96.1%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3770:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `ロボット機構分類_正規化`: 重複率 96.5%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3771:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `ロボット機構分類_補正後`: 重複率 96.5%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3772:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `マップ分類_補正後`: 重複率 97.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3773:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `最大可搬質量_kg`: 重複率 74.2%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3774:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `比較用可搬ランク`: 重複率 96.9%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3775:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `比較用リーチランク`: 重複率 96.5%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3776:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `繰返し位置決め精度_mm`: 重複率 86.0%, ユニーク値数 32
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3777:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `比較用精度ランク`: 重複率 97.4%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3778:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `速度/タクト適性ランク`: 重複率 97.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3779:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `標準サイクルタイム_sec`: 重複率 57.7%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3780:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `特殊環境タグ_確定`: 重複率 90.0%, ユニーク値数 23
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3781:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `特殊環境_仕様区分`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3782:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `EOAT搭載適性ランク`: 重複率 96.5%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3783:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `EOAT接続ゲート`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3784:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `協働・安全適性ランク`: 重複率 97.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3785:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `後追い確認要否`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3786:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `後追い確認内容`: 重複率 94.6%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3787:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06F_用途別・協働比較_統合` / `情報源URL`: 重複率 62.4%, ユニーク値数 86
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3788:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `得意領域/提案テーマ`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3789:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `未提携比較上の意味`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3790:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `初回確認事項`: 重複率 62.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3791:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06S_未提携先別_得意領域サマリ` / `優先度`: 重複率 81.2%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3792:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `最良精度`: 重複率 62.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3793:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `速度/サイクル入力状況`: 重複率 68.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3794:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `得意性能領域`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3795:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `誤読リスク`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3796:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06R_性能マップ_会社別読解` / `レビューで確認すること`: 重複率 62.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3797:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `速度入力件数`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3798:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `最大速度`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3799:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `サイクル入力件数`: 重複率 68.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3800:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `最短サイクル`: 重複率 75.0%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3801:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `速度/タクト比較の使い方`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3802:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `高速用途の仮評価`: 重複率 87.5%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3803:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `不足データ/調査テーマ`: 重複率 68.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3804:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06T_速度タクト比較マップ` / `レビュー注意点`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3805:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `今回の重点軸`: 重複率 62.5%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3806:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `速度/タクト取得状況`: 重複率 68.8%, ユニーク値数 5
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3807:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `次に必要な公式資料`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3808:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06Z_情報源・確認ゲート整理` / `正式判定上の扱い`: 重複率 93.8%, ユニーク値数 1
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3809:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `優先`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3810:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `不足スコア`: 重複率 95.2%, ユニーク値数 11
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3811:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `メーカー/企業`: 重複率 93.0%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3812:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `シリーズ/カテゴリ`: 重複率 76.0%, ユニーク値数 55
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3813:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `機構分類`: 重複率 96.5%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3814:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `可搬kg`: 重複率 74.2%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3815:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `06A判定`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3816:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `比較投入区分`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3817:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `速度/タクト不足`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3818:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `特殊環境状態`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3819:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `EOAT接続ゲート`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3820:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `不足内容`: 重複率 96.9%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3821:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `推奨アクション`: 重複率 96.9%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3822:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `比較資料での扱い`: 重複率 99.1%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3823:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06H_不足項目_形式別抽出` / `情報源URL`: 重複率 62.4%, ユニーク値数 86
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3824:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `比較投入区分`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3825:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `メーカー/企業`: 重複率 92.9%, ユニーク値数 17
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3826:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `シリーズ/カテゴリ`: 重複率 75.6%, ユニーク値数 58
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3827:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `機構分類`: 重複率 96.2%, ユニーク値数 9
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3828:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `可搬kg`: 重複率 74.9%, ユニーク値数 59
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3829:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `精度`: 重複率 86.6%, ユニーク値数 32
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3830:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `速度/タクト状態`: 重複率 99.2%, ユニーク値数 2
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3831:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `特殊環境状態`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3832:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `EOAT接続ゲート`: 重複率 98.3%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3833:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `比較可能軸`: 重複率 95.0%, ユニーク値数 12
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3834:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `比較資料での注記`: 重複率 98.7%, ユニーク値数 3
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3835:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06J_比較資料投入可否` / `情報源URL`: 重複率 62.2%, ユニーク値数 90
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3836:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `06A_ID`: 重複率 83.3%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3837:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `メーカー/企業`: 重複率 98.8%, ユニーク値数 16
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3838:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `シリーズ/カテゴリ`: 重複率 96.0%, ユニーク値数 55
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3839:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `製品形式`: 重複率 83.3%, ユニーク値数 229
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3840:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `機構分類`: 重複率 99.4%, ユニーク値数 8
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3841:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `軸種`: 重複率 99.6%, ユニーク値数 6
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3842:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `軸カテゴリ`: 重複率 97.5%, ユニーク値数 34
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3843:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `数値`: 重複率 78.9%, ユニーク値数 248
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3844:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `単位`: 重複率 99.4%, ユニーク値数 4
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3845:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `根拠状態`: 重複率 99.3%, ユニーク値数 10
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3846:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `比較時の注意`: 重複率 99.5%, ユニーク値数 7
+  C:\Users\fukada\Desktop\eoat-selection-db-main\output\source_profile_report.md:3847:- `source/competitor_robot_db/competitor_robot_db.xlsx` / `06K_比較用ロングデータ` / `情報源URL`: 重複率 93.7%, ユニーク値数 86
