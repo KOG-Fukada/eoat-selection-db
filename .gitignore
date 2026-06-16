@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Generated Excel reports are produced locally and are not committed,
+# because this PR workflow does not support binary file diffs.
+output/*.xlsx
+output/*.xlsm
+
+# Source Excel workbooks are binary originals. Keep them local or in an
+# approved secure storage location, then run the profiling script locally.
+source/**/*.xlsx
+source/**/*.xlsm
+source/**/~$*.xlsx
+source/**/~$*.xlsm
