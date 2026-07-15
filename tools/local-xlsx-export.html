@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excelデータ生成</title>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6}button{font-size:16px;padding:10px 18px}#msg{white-space:pre-wrap}</style>
+</head>
+<body>
+<h1>MST_企業 Excel生成</h1>
+<p id="msg">データを準備しています。</p>
+<button id="download" hidden>Excelをダウンロード</button>
+<script>
+(() => {
+  const msg = document.getElementById('msg');
+  const button = document.getElementById('download');
+  const rawHash = location.hash.slice(1);
+  if (!rawHash) { msg.textContent = '生成データが指定されていません。'; return; }
+  let rows;
+  try {
+    const raw = decodeURIComponent(rawHash);
+    rows = raw.split('~').map(row => row.split('^'));
+  } catch (e) {
+    msg.textContent = 'データの読込みに失敗しました。';
+    return;
+  }
+  const generate = () => {
+    const ws = XLSX.utils.aoa_to_sheet(rows);
+    ws['!cols'] = rows[0].map((_, c) => ({wch: Math.min(60, Math.max(12, ...rows.map(r => String(r[c] ?? '').length + 2)))}));
+    ws['!autofilter'] = {ref: XLSX.utils.encode_range({s:{r:0,c:0}, e:{r:rows.length-1,c:rows[0].length-1}})};
+    const wb = XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb, ws, 'MST_企業');
+    XLSX.writeFile(wb, 'MST_企業_移行_20260715.xlsx');
+  };
+  button.hidden = false;
+  button.addEventListener('click', generate);
+  msg.textContent = `MST_企業のみのExcelを生成します。\n企業数: ${rows.length - 1}件 / 列数: ${rows[0].length}列`;
+  setTimeout(generate, 400);
+})();
+</script>
+</body>
+</html>
